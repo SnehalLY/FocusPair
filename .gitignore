@@ -10,6 +10,7 @@ coverage/
 .vercel/
 .chrome-*/
 .eval-chrome/
+supabase/.temp/
 dogfood-output/
 design/previews/
 
