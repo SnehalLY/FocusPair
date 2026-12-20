@@ -1,0 +1,3 @@
+export function PageLoading(){return <div className="card row"><span className="spinner"/><span>Gathering your shared space…</span></div>}
+export function PageError({message,retry}:{message:string;retry?:()=>void}){return <div className="card"><p className="eyebrow">Something went sideways</p><p className="error">{message}</p>{retry&&<button className="btn btn-soft" onClick={retry}>Try again</button>}</div>}
+export function NoCircle(){return <div className="card empty"><div className="empty-icon">🌱</div><h2>Begin with your people</h2><p>Create a study circle or join one with an invite code.</p><a className="btn btn-primary" href="/app/circles">Set up a circle</a></div>}

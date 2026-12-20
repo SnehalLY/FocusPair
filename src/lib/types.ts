@@ -1,0 +1,9 @@
+export type Circle = { id:string; name:string; invite_code:string; role:string };
+export type Task = { id:string; title:string; label:string|null; due_at:string|null; completed_at:string|null; owner_id:string; assignee_id:string|null; circle_id:string|null };
+export type Goal = { id:string; title:string; target_value:number; current_value:number; unit:string|null; circle_id:string|null };
+export type DiaryEntry = { id:string; user_id:string; circle_id:string|null; mood:string|null; stickers:string[]; achievement:string; reflection:string|null; tomorrow_focus:string|null; visibility:"private"|"circle"; created_at:string; profiles?:{display_name:string|null;avatar_color:string|null}|null; diary_photos?:DiaryPhoto[]; diary_reactions?:{user_id:string}[] };
+export type DiaryPhoto = { id:string; storage_path:string; caption:string|null; signedUrl?:string };
+export type Habit = { id:string; name:string; emoji:string; owner_id:string; circle_id:string|null; schedule:Record<string,unknown>; habit_checkins?:{user_id:string;checkin_date:string}[] };
+export type FocusSession = { id:string; circle_id:string; owner_id:string; label:string; duration_seconds:number; started_at:string|null; paused_at:string|null; remaining_seconds:number|null; status:"running"|"paused"|"finished"; updated_at:string };
+export type Member = { user_id:string; role:string; profiles:{display_name:string|null;avatar_color:string|null}[] };
+export type Reminder = { id:string; title:string; remind_at:string; recurrence_text:string|null; enabled:boolean };

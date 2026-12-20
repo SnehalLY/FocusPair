@@ -1,0 +1,6 @@
+.chrome-*/
+dogfood-output/
+design/
+coverage/
+*.log
+.qa-session.curl
